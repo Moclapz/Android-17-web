@@ -1,0 +1,8 @@
+{
+  "name": "wasmdroid",
+  "description": "Native Android host, Wisp v1 TCP/UDP private relay, release manager, and hardware optimizer for running wasmdroid on ARM64 Android devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

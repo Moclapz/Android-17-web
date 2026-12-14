@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">wasmdroid</string>
+    <string name="nav_stage">Stage</string>
+    <string name="nav_relay">Relay</string>
+    <string name="nav_images">Images</string>
+    <string name="nav_optimize">Optimize</string>
+
+    <string name="stage_mode_cloud">Cloud</string>
+    <string name="stage_mode_local">Local</string>
+    <string name="stage_open_chrome">Chrome</string>
+    <string name="stage_fullscreen">Full screen</string>
+    <string name="stage_exit_fullscreen">Exit full screen</string>
+    <string name="stage_reload">Reload</string>
+    <string name="stage_local_not_ready_title">Local Android 17 Release Not Downloaded</string>
+    <string name="stage_local_not_ready_body">Download the verified v0.0.1 release (page, EROFS image, and 1080p 4-CPU snapshot) to run completely offline from 127.0.0.1:8497, or launch wasmdroid.dev live right now.</string>
+    <string name="stage_download_now">Go to Release Manager</string>
+    <string name="stage_launch_cloud">Launch wasmdroid.dev</string>
+    <string name="stage_start_local_server">Start Local Server &amp; Load</string>
+    <string name="stage_ram_warning_low">Low RAM headroom detected. Consider Chrome Eco Mode so Android does not reclaim WebView memory.</string>
+
+    <string name="relay_title">Private Wisp v1 Relay</string>
+    <string name="relay_subtitle">Run the native Kotlin Wisp v1 TCP &amp; UDP relay right on this phone—no PC, Termux, or Python needed.</string>
+    <string name="relay_start">Start Relay</string>
+    <string name="relay_stop">Stop Relay</string>
+    <string name="relay_copy_url">Copy WS URL</string>
+    <string name="relay_clear_log">Clear</string>
+    <string name="relay_status_running">Listening on 127.0.0.1</string>
+    <string name="relay_status_stopped">Stopped</string>
+    <string name="relay_policy_title">Public-Address Firewall Policy</string>
+    <string name="relay_policy_body">Origin-locked to https://wasmdroid.dev (and 127.0.0.1 local host). Refuses loopback, RFC1918 private LANs, CGNAT 100.64/10, link-local, NAT64, multicast, and this phone\'s active interface subnets after DNS lookup.</string>
+
+    <string name="images_title">Release v0.0.1 Assets</string>
+    <string name="images_subtitle">Resumable HTTP Range downloads with streaming 64 KB SHA-256 verification tailored for 4 GB RAM devices.</string>
+    <string name="images_download_core">Download Recommended Pack (1080p · 4 CPUs)</string>
+    <string name="images_cancel_download">Cancel</string>
+    <string name="images_verify_all">Verify SHA-256</string>
+    <string name="images_delete_all">Free Storage</string>
+
+    <string name="optimize_title">Device Tuning &amp; Telemetry</string>
+    <string name="optimize_subtitle">Auto-tuned for MediaTek Helio G81 / Mali-G52 MC2 / 4 GB RAM · 720×1600 HD+ displays.</string>
+    <string name="optimize_apply_kl5">Apply TECNO KL5 / Helio G81 Preset</string>
+
+    <string name="notif_channel_name">wasmdroid Local Server &amp; Relay</string>
+    <string name="notif_channel_desc">Keeps the local HTTP EROFS server and Wisp v1 network relay running reliably on Android 14.</string>
+    <string name="notif_title">wasmdroid Engine Active</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <string name="cd_back">Back</string>
+    <string name="cd_home">Home</string>
+    <string name="cd_reload">Reload stage</string>
+    <string name="cd_fullscreen">Toggle fullscreen</string>
+    <string name="cd_chrome">Open in Chrome Eco Mode</string>
+    <string name="cd_copy">Copy address</string>
+    <string name="cd_clear">Clear log</string>
+    <string name="cd_download">Download file</string>
+    <string name="cd_delete">Delete file</string>
+    <string name="cd_mascot">wasmdroid mascot</string>
+</resources>
